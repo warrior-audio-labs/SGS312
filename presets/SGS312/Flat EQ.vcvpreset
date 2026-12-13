@@ -1,0 +1,148 @@
+{
+  "plugin": "SGS312",
+  "model": "SGS312",
+  "version": "2.0.0",
+  "params": [
+    {
+      "id": 0,
+      "value": 0.0
+    },
+    {
+      "id": 1,
+      "value": 1.0
+    },
+    {
+      "id": 2,
+      "value": 0.0
+    },
+    {
+      "id": 3,
+      "value": 0.0
+    },
+    {
+      "id": 4,
+      "value": 0.0
+    },
+    {
+      "id": 5,
+      "value": 0.0
+    },
+    {
+      "id": 6,
+      "value": 1.0
+    },
+    {
+      "id": 7,
+      "value": 1.0
+    },
+    {
+      "id": 8,
+      "value": 0.5
+    },
+    {
+      "id": 9,
+      "value": 1.0
+    }
+  ],
+  "data": {
+    "bands": [
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      },
+      {
+        "levelA": 1.0,
+        "levelB": 1.0,
+        "decayPos": 0.5,
+        "cvAtten": 1.0
+      }
+    ],
+    "envFollowSource": 0
+  }
+}
